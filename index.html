@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1944 Flight Fight</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="hud">
+        <div class="hud-item">SCORE <span id="score">0</span></div>
+        <div class="hud-item">WAVE <span id="wave">1</span></div>
+        <div class="hud-item">
+          HULL
+          <span id="lives" class="lives"></span>
+        </div>
+      </div>
+      <canvas id="game" width="800" height="600"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>1944 <span>FLIGHT FIGHT</span></h1>
+        <p class="tagline">Scramble your fighter and clear the skies.</p>
+        <ul class="controls">
+          <li><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> / <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> — Fly</li>
+          <li><kbd>Space</kbd> — Fire guns</li>
+          <li><kbd>P</kbd> — Pause</li>
+        </ul>
+        <button id="start-btn" type="button">Start Mission</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
