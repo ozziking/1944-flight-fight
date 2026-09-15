@@ -1,0 +1,10 @@
+{
+  "name": "1944 Flight Fight",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "vite-dev-server",
+      "command": "npm run dev"
+    }
+  ]
+}
